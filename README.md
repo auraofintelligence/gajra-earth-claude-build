@@ -35,20 +35,32 @@ GAJRA Earth is the Global Association for Joyful Responsible Abundance on Earth:
 
 ## The site
 
-Eleven static pages, no build step, no framework, no analytics, no accounts. Fully readable with JavaScript off. Committed single-theme night design, because the aurora needs the dark.
+Seventeen top-level static pages, no build step, no framework, no analytics, no accounts. Fully readable with JavaScript off. Committed single-theme night design, because the aurora needs the dark.
 
 - `index.html` : the invitation, the record correction, the trinity, the ask
 - `trinity.html` : joyful, responsible, abundant, held together on purpose
 - `scales.html` : the garland from one flower to the aurora
 - `past.html` / `present.html` / `future.html` : the temporal axis
-- `questions.html` : eight open problems, numbered for pull requests
+- `questions.html` : ten open problems, numbered for pull requests
 - `sign-on.html` : the pledge and the mechanism
 - `archive.html` : what was planned, what did not launch, what was learned
 - `licence.html` : terms, honesty labels, contact
 - `site-map.html` : everything, no JS required
+- `asking.html` : conversation prompts, explicit publication choices and browser-local intake/export
+- `map.html` : public group sign-on map using town/island-scale locations and NASA Blue Marble imagery
+- `where-it-stands.html` : dated landscape of alignment institutions and positions, requiring current source checks
+- `watch.html` : source-linked daily research leads on civilian governance, law, data centres and AI alignment
+- `ahead.html` : dated forthcoming events, consultations and open participation doors, with expired entries retained
+- `support.html` : funding research leads, not confirmed GAJRA funding
 - `SIGNATORIES.md` : the garland itself. Sign by pull request; merged means signed
 - `CONTRIBUTING.md` : signing rules and content house style
 - `archive/ico-era/` : an earlier single-page site from the GAJRA-earth repo, kept unedited, with its licence as shipped. NOT the original WordPress gajra.earth, which predates every repository here and is not archived.
+
+## Current research registers
+
+The 1 December 2026 source revision records continuing Watch and Ahead updates. The public append-style registers are `data/watch.jsonl` and `data/ahead.jsonl`; `data/watch-keywords.json` records research lanes. `data/groups.json` supplies public map entries. Watch is a research-lead register rather than a verified live news service. The source date and the observation date remain distinct. Ahead separates scheduled events from actual opportunities to submit or participate; check the original authority before acting. Neither page proves a particular automation schedule, coverage or official relationship.
+
+Asking records only with permission and retains the participant's own words. The local intake tool is not a membership database. The group map is deliberately coarse, and sign-on does not establish registered association status or representation of a community. This is separate from [GAJRA Earth Public Hub](https://auraofintelligence.github.io/gajra-earth-public-hub/) and the proposed [P4A membership platform](https://auraofintelligence.github.io/p4a-membership/).
 
 ## Run locally
 
